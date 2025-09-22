@@ -1,0 +1,6 @@
+print("Hello World")
+print("Zach Goodrich")
+print("Industrial and Systems Egeenirng")
+print("I Want to learn python")
+print("no, prior experiance")
+print("1. I have alpacas 2. I am a cyclist 3. i like tech")
